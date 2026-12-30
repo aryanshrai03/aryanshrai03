@@ -2,9 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=150&section=header&text=Aryansh%20Rai&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Builder&descSize=16&descAlignY=55" alt="Aryansh Rai" width="100%" />
 
-<a href="https://github.com/aryanshrai03">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=35&lines=Full-Stack+Developer;Building+AI%2FML+algorithms;React%2C+TypeScript%2C+Node.js%2C+Supabase" alt="Typing" />
-</a>
 
 <br />
 
@@ -35,6 +32,6 @@ Most of my code lives in private repositories. Public work is on my [repositorie
 
 <br /><br />
 
-<sub>Most of my repos are private, so these stats are juss not real 👅</sub>
+<sub>These stats are just for illustrative purposes.</sub>
 
 </div>
